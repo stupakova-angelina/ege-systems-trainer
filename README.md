@@ -32,6 +32,8 @@
 ```
 # Структура 
 
-ege-systems-trainer/
-├── main.py          # Весь код тренажёра
-└── README.md        # Документация для GitHub
+ege-systems-trainer
+
+-- main.py          # Весь код тренажёра
+-- README.md        # Документация для GitHub
+   ---
