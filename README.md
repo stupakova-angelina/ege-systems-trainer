@@ -34,6 +34,13 @@
 
 ege-systems-trainer
 
--- main.py          # Весь код тренажёра
--- README.md        # Документация для GitHub
-   ---
+main.py          # Весь код тренажёра
+
+README.md        # Документация для GitHub
+
+LICENSE          # Лицензия MIT
+
+
+.gitignore       # Файл исключений для Git
+
+
